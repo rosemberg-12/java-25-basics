@@ -1,4 +1,4 @@
-import flexible_constructor.Child;
+import newfeatures.flexibleconstructor.Child;
 
 void main() {
     var player1= new Child("Lamine", "Yamal", 17);

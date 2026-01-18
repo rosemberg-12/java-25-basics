@@ -1,4 +1,4 @@
-package flexible_constructor;
+package newfeatures.flexibleconstructor;
 
 public abstract class Person {
 
